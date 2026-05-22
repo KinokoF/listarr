@@ -5,7 +5,7 @@ import { Media } from "../models/media.js";
 import { TYPE_TO_FILENAME } from "../utils/constants.js";
 
 async function tmdbToImdb(tmdbIds: number[]): Promise<string[]> {
-    console.log(`[OUTPUT.WRITE-STEVENLU-LIST] Converting ${tmdbIds.length} TMDB ids to IMDb ids...`);
+    console.log(`[OUTPUT.WRITE-STEVENLU-CUSTOM] Converting ${tmdbIds.length} TMDB ids to IMDb ids...`);
 
     const imdbIds = [];
 
@@ -33,7 +33,7 @@ export async function writeStevenluCustom(medias: Media[], dirParams: DirParams)
 
         writeFileSync(path, JSON.stringify(items));
 
-        console.log(`[OUTPUT.WRITE-STEVENLU-LIST] Wrote ${path}`);
+        console.log(`[OUTPUT.WRITE-STEVENLU-CUSTOM] Wrote ${path}`);
     }
 
     console.log("[OUTPUT.WRITE-STEVENLU-CUSTOM] End");
