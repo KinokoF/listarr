@@ -1,0 +1,43 @@
+{
+    "env": {
+        "tmdbToken": "<your TMDB token>",
+        "region": "IT"
+    },
+    "discover": {
+        "movies": {
+            "enabled": true,
+            "voteAvgGte": 6.5,
+            "voteCountGte": 100,
+            "sortBy": "vote_average.desc",
+            "limit": 3500
+        },
+        "miniseries": {
+            "enabled": false,
+            "voteAvgGte": 6.5,
+            "voteCountGte": 100,
+            "sortBy": "vote_average.desc",
+            "limit": 0
+        },
+        "tvs": {
+            "enabled": false,
+            "voteAvgGte": 6.5,
+            "voteCountGte": 100,
+            "sortBy": "vote_average.desc",
+            "limit": 0
+        }
+    },
+    "output": {
+        "tmdbList": {
+            "enabled": false,
+            "id": 1234
+        },
+        "stevenluCustom": {
+            "enabled": true,
+            "dir": "C:/html/stevenlu-custom/"
+        },
+        "customList": {
+            "enabled": false,
+            "dir": "C:/html/custom-list/"
+        }
+    }
+}
